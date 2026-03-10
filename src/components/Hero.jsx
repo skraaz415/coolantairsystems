@@ -13,7 +13,7 @@ const Hero = () => {
   return (
     <section
       id="hero"
-      className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden bg-white"
+      className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden bg-white nothing"
     >
       {/* Background decorative elements */}
       <div className="absolute top-0 right-0 w-1/2 h-full opacity-5">
